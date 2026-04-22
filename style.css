@@ -1,0 +1,263 @@
+/* style.css - Site-wide styles with hardened dark/light mode */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap');
+
+body { 
+    font-family: 'Inter', system_ui, sans-serif; 
+}
+.title-font { 
+    font-family: 'Space Grotesk', sans-serif; 
+}
+
+html, body { 
+    overflow-x: hidden; 
+    max-width: 100%; 
+}
+.container { 
+    max-width: 100%; 
+    padding-left: 1rem; 
+    padding-right: 1rem; 
+}
+
+/* Fixed header */
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 50;
+    background-color: rgb(24 24 27);
+    border-bottom: 1px solid rgb(39 39 42);
+}
+
+/* Light mode overrides */
+.light nav {
+    background-color: white;
+    border-bottom-color: rgb(229 231 235);
+}
+
+.logo-text { color: white; }
+.light .logo-text { color: rgb(17 24 39); }
+
+.mode-button {
+    transition: all 0.2s ease;
+}
+.mode-button:hover {
+    background-color: rgb(13 148 136);
+    color: white;
+}
+.light .mode-button {
+    background-color: rgb(37 99 235);
+    color: rgb(250 204 21);
+}
+
+/* DARK MODE - Explicit & hardened */
+body.dark {
+    background-color: rgb(9 9 11);
+    color: rgb(244 244 245);
+}
+
+.dark .bg-zinc-950 { background-color: rgb(9 9 11); }
+.dark .bg-zinc-900 { background-color: rgb(24 24 27); }
+.dark .text-zinc-400 { color: rgb(161 161 170); }
+.dark .text-zinc-500 { color: rgb(113 113 122); }
+
+/* LIGHT MODE - Hardened */
+.light body {
+    background-color: rgb(250 250 250);
+    color: rgb(17 24 39);
+}
+.light .bg-zinc-900 { background-color: rgb(249 250 251); }
+.light .bg-zinc-950 { background-color: rgb(250 250 250); }
+.light .text-zinc-400 { color: rgb(107 114 128); }
+.light .text-zinc-500 { color: rgb(107 114 128); }
+
+/* Explanatory text block - FIXED */
+.explanatory-section {
+    background-color: rgb(9 9 11);
+}
+.light .explanatory-section {
+    background-color: rgb(250 250 250);
+}
+
+/* Express converter */
+.express-wrapper {
+    background-color: rgb(24 24 27);
+    border-radius: 1.75rem;
+    padding: 2rem 1.75rem;
+    border: 1px solid rgb(39 39 42);
+    margin: 0 auto;
+    max-width: 640px;
+}
+
+.light .express-wrapper {
+    background-color: white;
+    border-color: rgb(229 231 235);
+}
+
+.express-input,
+.unit-select {
+    background-color: rgb(39 39 42);
+    border-color: rgb(63 63 70);
+    color: rgb(244 244 245);
+}
+
+.light .express-input,
+.light .unit-select {
+    background-color: white;
+    border-color: rgb(209 213 219);
+    color: rgb(17 24 39);
+}
+
+.convert-label {
+    color: rgb(45 212 191);
+}
+.light .convert-label {
+    color: rgb(13 148 136);
+}
+
+/* HERO AREA - Permanently stacked */
+.express-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 2.25rem;
+    width: 100%;
+}
+
+.express-input {
+    font-size: clamp(1.4rem, 5vw, 2.5rem);
+    padding: 1.25rem 1.5rem;
+    text-align: center;
+}
+
+.unit-select {
+    font-size: clamp(1rem, 3.8vw, 1.35rem);
+    padding: 1.25rem 1.25rem;
+    min-width: 110px;
+}
+
+.swap-button {
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    color: rgb(45 212 191);
+}
+.swap-button:hover {
+    transform: scale(1.15) rotate(180deg);
+    color: rgb(103 232 249);
+}
+
+.light .swap-button {
+    color: rgb(13 148 136);
+}
+
+/* Small screen protection */
+@media (max-width: 640px) {
+    .express-wrapper {
+        padding: 1.75rem 1.25rem;
+        border-radius: 1.5rem;
+    }
+    .express-stack {
+        gap: 1.75rem;
+    }
+}
+
+/* Converter cards */
+.dark .converter-card {
+    background-color: rgb(24 24 27);
+    border-color: rgb(39 39 42);
+}
+.light .converter-card {
+    background-color: white;
+    border-color: rgb(229 231 235);
+}
+
+/* === ALWAYS DARK HEADER & FOOTER === */
+nav {
+    background-color: rgb(24 24 27) !important;
+    border-bottom-color: rgb(39 39 42) !important;
+}
+.logo-text { color: white !important; }
+
+.mode-button {
+    background-color: rgb(39 39 42) !important;
+    color: white !important;
+}
+.mode-button:hover {
+    background-color: rgb(13 148 136) !important;
+}
+
+/* Footer always dark */
+footer {
+    background-color: rgb(24 24 27) !important;
+    border-top-color: rgb(39 39 42) !important;
+}
+footer a {
+    color: rgb(161 161 170) !important;
+}
+footer a:hover {
+    color: white !important;
+}
+
+.dark .title-font, .dark h1, .dark h2 { color: rgb(255 255 255) !important; }
+.light .title-font, .light h1, .light h2 { color: rgb(17 24 39) !important; }
+
+/* ULTIMATE HERO HEADLINE FIX - Highest specificity */
+.title-font {
+    color: rgb(17 24 39) !important;           /* Light mode default */
+}
+
+.dark .title-font,
+.dark h1,
+.dark h2 {
+    color: rgb(255 255 255) !important;
+}
+
+.light .title-font,
+.light h1,
+.light h2 {
+    color: rgb(17 24 39) !important;
+}
+
+/* FINAL HERO HEADLINE OVERRIDE - Highest specificity */
+.title-font {
+    color: rgb(17 24 39) !important;
+}
+
+.dark .title-font {
+    color: rgb(255 255 255) !important;
+}
+
+.light .title-font {
+    color: rgb(255 255 255) !important;
+}
+/* HEADER SPECIFIC CHANGES - Irrespective of mode */
+.logo-text {
+    color: white !important;
+}
+
+.mode-button {
+    background-color: black !important;
+    color: white !important;
+}
+
+.mode-button:hover {
+    background-color: rgb(13 148 136) !important; /* teal-600 */
+}
+
+#theme-icon.fa-moon {
+    color: white !important;
+}
+
+#theme-icon.fa-sun {
+    color: rgb(250 204 21) !important; /* yellow */
+}
+
+/* Enhanced dark mode prose for static pages */
+.prose.prose-invert h2 {
+    color: rgb(255 255 255) !important;
+}
+.prose.prose-zinc {
+    color: rgb(212 212 216);
+}
+.prose.prose-zinc strong {
+    color: rgb(255 255 255);
+}

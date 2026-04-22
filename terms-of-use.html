@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Terms of Use for MB Unit Converter">
+    <title>Terms of Use - MB Unit Converter</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="dark pt-20">
+
+    <!-- SHARED HEADER (always dark) -->
+    <script>
+        fetch('header.html')
+            .then(response => response.text())
+            .then(html => {
+                const headerDiv = document.createElement('div');
+                headerDiv.innerHTML = html;
+                document.body.insertBefore(headerDiv, document.body.firstChild);
+            });
+    </script>
+
+    <div class="container mx-auto max-w-4xl pt-16 pb-24 px-6 bg-zinc-950 min-h-screen">
+        <h1 class="title-font text-4xl md:text-5xl font-semibold tracking-tighter mb-12 text-white">Terms of Use</h1>
+        
+        <div class="prose prose-invert max-w-none prose-zinc text-zinc-300 leading-relaxed text-[17px]">
+            <p class="text-sm text-zinc-500 mb-8"><strong>Last updated: April 2026</strong></p>
+            
+            <p>MB Unit Converter is operated by Martyn Bellamy Software, trading as <strong class="text-white">MB Software</strong>, a UK-based company. By accessing or using this website, you agree to be bound by these Terms of Use.</p><br>
+
+            <h2 class="text-white">1. Acceptance of Terms</h2><br>
+            <p>MB Software provides the MB Unit Converter website for informational and educational purposes only. Your use of the Service is governed by these Terms of Use and our Privacy Policy.</p><br>
+
+            <h2 class="text-white">2. Changes to the Terms</h2><br>
+            <p>We reserve the right to modify these Terms of Use at any time. Such changes will be effective immediately upon posting on this page.</p><br>
+
+            <h2 class="text-white">3. Use of the Service</h2><br>
+            <p>The Service is provided free of charge for personal and non-commercial use. You agree not to:</p><br>
+            <ul class="list-disc pl-6 space-y-2 text-zinc-300">
+                <li>Infringe any intellectual property rights of MB Software or any third party</li><br>
+                <li>Use the Service for any unlawful purpose</li><br>
+                <li>Attempt to reverse engineer, decompile, or access the source code</li><br>
+                <li>Reproduce, duplicate, copy, sell, or commercially exploit any part of the Service without explicit permission</li><br>
+            </ul>
+
+            <br><h2 class="text-white">4. No Warranty</h2>
+            <br><p>The Service is provided on an <strong class="text-white">"AS IS"</strong> and "AS AVAILABLE" basis, without any warranties of any kind.</p>
+
+            <br><h2 class="text-white">5. Limitation of Liability</h2>
+            <br><p>To the fullest extent permitted by the laws of England and Wales, MB Software shall not be liable for any direct, indirect, incidental, special, or consequential damages arising from your use of the Service.</p>
+
+            <br><h2 class="text-white">6. Governing Law</h2>
+            <br><p>These Terms of Use shall be governed by and construed in accordance with the laws of England and Wales.</p>
+
+            <br><h2 class="text-white">7. General</h2>
+            <br><p>These Terms constitute the entire agreement between you and MB Software.</p>
+            
+            <div class="mt-16 pt-12 border-t border-zinc-800 text-sm text-zinc-500">
+                © 2026 Martyn Bellamy Software (trading as MB Software). All rights reserved.
+            </div>
+        </div>
+    </div>
+
+    <!-- SHARED FOOTER (always dark) -->
+    <script>
+        fetch('footer.html')
+            .then(response => response.text())
+            .then(html => {
+                const footerDiv = document.createElement('div');
+                footerDiv.innerHTML = html;
+                document.body.appendChild(footerDiv);
+            });
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>

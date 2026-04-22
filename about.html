@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About MB Unit Converter">
+    <title>About - MB Unit Converter</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="dark pt-20">
+
+    <!-- SHARED HEADER (always dark) -->
+    <script>
+        fetch('header.html')
+            .then(response => response.text())
+            .then(html => {
+                const headerDiv = document.createElement('div');
+                headerDiv.innerHTML = html;
+                document.body.insertBefore(headerDiv, document.body.firstChild);
+            });
+    </script>
+
+    <div class="container mx-auto max-w-3xl pt-16 pb-24 px-6 bg-zinc-950 min-h-screen">
+        <h1 class="title-font text-4xl md:text-5xl font-semibold tracking-tighter mb-12 text-white">About MB Unit Converter</h1>
+        
+        <div class="prose prose-invert max-w-none prose-zinc text-zinc-300 leading-relaxed text-[17px]">
+            <p class="text-lg">MB Unit Converter is developed and operated by Martyn Bellamy Software (trading as <strong class="text-white">MB Software</strong>), a UK-based software company specialising in practical, high-quality online tools.</p>
+            <br>
+            <p>Our goal is to provide fast, accurate, and beautifully designed unit conversion tools that work seamlessly across all devices — from smartphones to desktops.</p>
+            <br>
+            <p>All converters on this site use carefully verified conversion factors based on international standards (SI and others). The tools are provided free of charge for personal and educational use.</p>
+            <br>
+            <p>We strive for accuracy but recommend verifying critical calculations independently. The service is offered "as is" without warranty.</p>
+            
+            <div class="mt-16 pt-12 border-t border-zinc-800 text-sm text-zinc-500">
+                © 2026 Martyn Bellamy Software (trading as MB Software). All rights reserved.
+            </div>
+        </div>
+    </div>
+
+    <!-- SHARED FOOTER (always dark) -->
+    <script>
+        fetch('footer.html')
+            .then(response => response.text())
+            .then(html => {
+                const footerDiv = document.createElement('div');
+                footerDiv.innerHTML = html;
+                document.body.appendChild(footerDiv);
+            });
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>

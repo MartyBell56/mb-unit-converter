@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sitemap - MB Unit Converter">
+    <title>Sitemap - MB Unit Converter</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="dark pt-20">
+
+    <!-- SHARED HEADER -->
+    <script>
+        fetch('header.html')
+            .then(response => response.text())
+            .then(html => {
+                const headerDiv = document.createElement('div');
+                headerDiv.innerHTML = html;
+                document.body.insertBefore(headerDiv, document.body.firstChild);
+            });
+    </script>
+
+    <div class="container mx-auto max-w-4xl pt-16 pb-24 px-6 bg-zinc-950 min-h-screen">
+        <h1 class="title-font text-4xl md:text-5xl font-semibold tracking-tighter mb-12 text-white">Sitemap</h1>
+        
+        <div class="grid md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-2xl font-semibold mb-8 text-teal-400 tracking-tight">Main Pages</h2>
+                <ul class="space-y-5 text-lg text-zinc-300">
+                    <li><a href="index.html" class="hover:text-teal-400 transition-colors duration-200">Home / Length Converter</a></li>
+                    <li><a href="weight.html" class="hover:text-teal-400 transition-colors duration-200">Weight and Mass Converter</a></li>
+                    <li><a href="volume.html" class="hover:text-teal-400 transition-colors duration-200">Volume Converter</a></li>
+                    <li><a href="temperature.html" class="hover:text-teal-400 transition-colors duration-200">Temperature Converter</a></li>
+                    <li><a href="area.html" class="hover:text-teal-400 transition-colors duration-200">Area Converter</a></li>
+                    <li><a href="pressure.html" class="hover:text-teal-400 transition-colors duration-200">Pressure Converter</a></li>
+                    <li><a href="energy.html" class="hover:text-teal-400 transition-colors duration-200">Energy Converter</a></li>
+                    <li><a href="power.html" class="hover:text-teal-400 transition-colors duration-200">Power Converter</a></li>
+                    <li><a href="force.html" class="hover:text-teal-400 transition-colors duration-200">Force Converter</a></li>
+                    <li><a href="time.html" class="hover:text-teal-400 transition-colors duration-200">Time Converter</a></li>
+                    <li><a href="speed.html" class="hover:text-teal-400 transition-colors duration-200">Speed Converter</a></li>
+                    <li><a href="radiation.html" class="hover:text-teal-400 transition-colors duration-200">Radiation-Absorbed Dose Converter</a></li>
+                    <li><a href="prefixes.html" class="hover:text-teal-400 transition-colors duration-200">Prefixes Converter</a></li>
+                    <li><a href="about.html" class="hover:text-teal-400 transition-colors duration-200">About</a></li>
+                    <li><a href="terms-of-use.html" class="hover:text-teal-400 transition-colors duration-200">Terms of Use</a></li>
+                    <li><a href="privacy.html" class="hover:text-teal-400 transition-colors duration-200">Privacy Policy</a></li>
+                    <li><a href="sitemap.html" class="hover:text-teal-400 transition-colors duration-200">Sitemap</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h2 class="text-2xl font-semibold mb-8 text-teal-400 tracking-tight">Converters</h2>
+                <ul class="space-y-5 text-lg text-zinc-300">
+                    <li><a href="index.html" class="hover:text-teal-400 transition-colors duration-200">Length Converter</a></li>
+                    <li><a href="weight.html" class="hover:text-teal-400 transition-colors duration-200">Weight and Mass Converter</a></li>
+                    <li><a href="volume.html" class="hover:text-teal-400 transition-colors duration-200">Volume Converter</a></li>
+                    <li><a href="temperature.html" class="hover:text-teal-400 transition-colors duration-200">Temperature Converter</a></li>
+                    <li><a href="area.html" class="hover:text-teal-400 transition-colors duration-200">Area Converter</a></li>
+                    <li><a href="pressure.html" class="hover:text-teal-400 transition-colors duration-200">Pressure Converter</a></li>
+                    <li><a href="energy.html" class="hover:text-teal-400 transition-colors duration-200">Energy Converter</a></li>
+                    <li><a href="power.html" class="hover:text-teal-400 transition-colors duration-200">Power Converter</a></li>
+                    <li><a href="force.html" class="hover:text-teal-400 transition-colors duration-200">Force Converter</a></li>
+                    <li><a href="time.html" class="hover:text-teal-400 transition-colors duration-200">Time Converter</a></li>
+                    <li><a href="speed.html" class="hover:text-teal-400 transition-colors duration-200">Speed Converter</a></li>
+                    <li><a href="radiation.html" class="hover:text-teal-400 transition-colors duration-200">Radiation-Absorbed Dose Converter</a></li>
+                    <li><a href="prefixes.html" class="hover:text-teal-400 transition-colors duration-200">Prefixes Converter</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- SHARED FOOTER -->
+    <script>
+        fetch('footer.html')
+            .then(response => response.text())
+            .then(html => {
+                const footerDiv = document.createElement('div');
+                footerDiv.innerHTML = html;
+                document.body.appendChild(footerDiv);
+            });
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>

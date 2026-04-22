@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Instant pressure conversions: kPa ↔ psi, bar, atm, MPa and more. Real-time precision.">
+    <title>Pressure Converter - MB Unit Converter</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="dark pt-20">
+
+    <!-- SHARED HEADER -->
+    <script>
+        fetch('header.html')
+            .then(response => response.text())
+            .then(html => {
+                const headerDiv = document.createElement('div');
+                headerDiv.innerHTML = html;
+                document.body.insertBefore(headerDiv, document.body.firstChild);
+            });
+    </script>
+
+    <!-- HERO + EXPRESS CONVERTER -->
+    <header class="container mx-auto pt-12 pb-16">
+        <div class="text-center mb-12">
+            <h2 class="title-font font-semibold tracking-tighter text-5xl md:text-6xl lg:text-7xl leading-none text-white">
+                Pressure.<br>Instant.<br>Accurate.
+            </h2>
+            <p class="mt-6 text-xl text-zinc-400 max-w-md mx-auto">
+                Convert kPa ↔ psi, bar, atm, MPa and more — perfectly precise on every device.
+            </p>
+        </div>
+
+        <div class="express-wrapper">
+            <div class="express-stack">
+                <!-- FROM / TO sections identical to area.html -->
+                <div>
+                    <div class="flex justify-between mb-3">
+                        <span class="text-xs uppercase tracking-widest text-zinc-400 font-medium">FROM</span>
+                    </div>
+                    <div class="flex gap-3 items-center">
+                        <input id="expr-value" type="number" value="1" oninput="liveExpressConvert()" 
+                               class="express-input flex-1 border rounded-2xl font-medium input-focus">
+                        <select id="expr-from" onchange="liveExpressConvert()" 
+                                class="unit-select border rounded-2xl px-5 font-medium"></select>
+                    </div>
+                </div>
+
+                <div class="flex flex-col items-center justify-center py-2">
+                    <span class="convert-label">CONVERTS TO</span>
+                    <button onclick="swapExpress()" 
+                            class="swap-button mt-3 p-3 rounded-full hover:bg-zinc-800 transition">
+                        <i class="fa-solid fa-arrows-up-down text-5xl"></i>
+                    </button>
+                </div>
+
+                <div>
+                    <div class="flex justify-between mb-3">
+                        <span class="text-xs uppercase tracking-widest text-zinc-400 font-medium">TO</span>
+                    </div>
+                    <div class="flex gap-3 items-center">
+                        <input id="expr-result" type="text" readonly 
+                               class="express-input flex-1 border rounded-2xl font-medium">
+                        <select id="expr-to" onchange="liveExpressConvert()" 
+                                class="unit-select border rounded-2xl px-5 font-medium"></select>
+                    </div>
+                </div>
+            </div>
+            <p class="text-center text-sm text-zinc-500 mt-10">Real-time • Precise conversion factors</p>
+        </div>
+    </header>
+
+    <!-- ALL UNIT CONVERTERS + EXPLANATORY TEXT + FOOTER identical to area.html -->
+    <section class="container mx-auto py-16">
+        <h2 class="text-3xl font-semibold tracking-tight mb-10 text-white">All Unit Converters</h2>
+        <div id="category-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"></div>
+    </section>
+
+    <div class="explanatory-section border-t border-zinc-800 py-16">
+        <div class="container mx-auto prose prose-invert max-w-3xl text-white">
+            <p>A unit is a measurement of a quantity that is defined or adopted by tradition or law. Other quantities can be expressed as a multiple of the unit.</p>
+            <p>The global standard is the International System of Units (SI). This site provides a convenient way to convert between units across different systems.</p>
+        </div>
+    </div>
+
+    <script>
+        fetch('footer.html')
+            .then(response => response.text())
+            .then(html => {
+                const footerDiv = document.createElement('div');
+                footerDiv.innerHTML = html;
+                document.body.appendChild(footerDiv);
+            });
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>
